@@ -1,0 +1,14 @@
+{
+  "name": "sistema-chamados-sqlite-git",
+  "version": "1.0.0",
+  "description": "Mini sistema de chamados com Node.js, Express, SQLite e orientações de Git.",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^6.0.1"
+  }
+}

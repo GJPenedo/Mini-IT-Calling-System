@@ -1,0 +1,4 @@
+node_modules/
+banco_chamados.db
+npm-debug.log
+.DS_Store
